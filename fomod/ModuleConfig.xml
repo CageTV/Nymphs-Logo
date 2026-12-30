@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+  <moduleName>Nymphs Logo</moduleName>
+  <requiredInstallFiles>
+    <folder source="Core" destination="" />
+  </requiredInstallFiles>
+  <installSteps order="Explicit">
+    <installStep name="Skyrim version">
+      <optionalFileGroups order="Explicit">
+        <group name="DLL" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Skyrim 1.6.1170 and 1.7.x">
+              <description>The new DLL.</description>
+              <files><folder source="DLL-new" destination="" /></files>
+              <typeDescriptor><type name="Recommended" /></typeDescriptor>
+            </plugin>
+            <plugin name="Skyrim 1.6.1130 and older, and VR">
+              <description>The older DLL. Not tested in game.</description>
+              <files><folder source="DLL-older" destination="" /></files>
+              <typeDescriptor><type name="Optional" /></typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+  </installSteps>
+</config>

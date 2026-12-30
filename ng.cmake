@@ -1,0 +1,4 @@
+ng_plugin(TARGET NymphsLogo NAME NymphsLogo VERSION 1.0.3 ROOT "${CMAKE_CURRENT_LIST_DIR}"
+    SOURCES src/main.cpp
+    INCLUDES "${CMAKE_CURRENT_LIST_DIR}/src" "${CMAKE_CURRENT_LIST_DIR}/include"
+    PCH "${CMAKE_CURRENT_LIST_DIR}/src/PCH.h")
